@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priyanshu Singh | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+}
+
+/* NAV */
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+background:#111;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav h2{
+color:#ff7a00;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff7a00;
+}
+
+/* HERO */
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 10%;
+flex-wrap:wrap;
+gap:40px;
+}
+
+.hero-text{
+max-width:520px;
+}
+
+.hero-text h1{
+font-size:48px;
+line-height:1.2;
+}
+
+.hero-text span{
+color:#ff7a00;
+}
+
+.hero-text p{
+margin:15px 0;
+color:#aaa;
+font-size:16px;
+}
+
+.btn{
+display:inline-block;
+background:#ff7a00;
+padding:12px 22px;
+border-radius:8px;
+text-decoration:none;
+color:white;
+margin-top:10px;
+margin-right:10px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#ff5500;
+transform:translateY(-2px);
+}
+
+/* 🔥 IMAGE PREMIUM STYLE */
+.hero img{
+width:300px;
+border-radius:20px;
+
+border:3px solid rgba(255,255,255,0.8);
+
+box-shadow:
+0 0 20px rgba(255,255,255,0.4),
+0 0 40px rgba(255,122,0,0.6);
+
+padding:6px;
+background:rgba(255,255,255,0.05);
+
+transition:0.4s;
+}
+
+.hero img:hover{
+transform:scale(1.05);
+}
+
+/* SECTION */
+.section{
+padding:70px 10%;
+}
+
+.section h2{
+color:#ff7a00;
+margin-bottom:20px;
+font-size:28px;
+}
+
+/* ABOUT */
+ul li{
+color:#ddd;
+line-height:1.8;
+}
+
+/* SKILLS */
+.skills span{
+display:inline-block;
+background:#1a1a1a;
+padding:10px 15px;
+margin:5px;
+border-radius:8px;
+transition:0.3s;
+}
+
+.skills span:hover{
+background:#ff7a00;
+}
+
+/* PROJECTS */
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1a1a1a;
+padding:20px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px rgba(255,122,0,0.3);
+}
+
+/* EXPERIENCE */
+.exp{
+margin-bottom:20px;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<h2>Priyanshu</h2>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-text">
+<h1>Hi, I'm <span>Priyanshu Singh</span></h1>
+<p>Data Analyst | Operations Leader | CSE @ KIIT</p>
+<p>Helping businesses make smarter decisions using data & analytics.</p>
+
+<a href="https://drive.google.com/file/d/1tSFClcjZUBu4iKEf_ok9uouCdBIddk9f/view" target="_blank" class="btn">Resume</a>
+<a href="https://github.com/priyanshu-singh111" target="_blank" class="btn">GitHub</a>
+<a href="https://www.linkedin.com/in/priyanshu-singh-b288aa203" target="_blank" class="btn">LinkedIn</a>
+</div>
+
+<img src="EXACTLY.jpg">
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+<h2>About Me</h2>
+
+<p>I am a <strong>Data Analyst</strong> with a strong foundation in data analysis, data visualization, and statistics.</p>
+
+<p>Currently, I am pursuing <strong>B.Tech in Computer Science Engineering</strong> at KIIT University (Batch of 2027).</p>
+
+<p>I have hands-on experience working with real-world datasets and transforming raw data into meaningful, actionable insights.</p>
+
+<h3 style="margin-top:20px;">Technical Expertise</h3>
+
+<ul>
+<li>Data cleaning and analysis using Python (Pandas, NumPy)</li>
+<li>Writing complex SQL queries for data extraction and analysis</li>
+<li>Building interactive dashboards using Power BI</li>
+<li>Advanced data analysis using Microsoft Excel</li>
+<li>Applying statistical techniques to identify trends</li>
+</ul>
+
+<p style="margin-top:15px;">
+Completed multiple end-to-end data analysis projects focused on business insights and decision-making.
+</p>
+
+<p style="margin-top:15px;">
+Actively seeking Data Analyst internships and entry-level opportunities.
+</p>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+<h2>Skills</h2>
+<div class="skills">
+<span>Python</span>
+<span>SQL</span>
+<span>Power BI</span>
+<span>Tableau</span>
+<span>Excel</span>
+<span>JavaScript</span>
+<span>PHP</span>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Student Performance Analysis</h3>
+<p>Python, Pandas, Matplotlib</p>
+</div>
+
+<div class="card">
+<h3>YouTube Analytics</h3>
+<p>SQL & Google Analytics</p>
+</div>
+
+<div class="card">
+<h3>Market Basket Analysis</h3>
+<p>Apriori Algorithm</p>
+</div>
+
+<div class="card">
+<h3>Sales Dashboard</h3>
+<p>Power BI Dashboard</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+<h2>Contact</h2>
+<p>Email: hi.priyanshuu@gmail.com</p>
+<p>Phone: +91-9608792960</p>
+<p>Location: Bhubaneswar, India</p>
+</section>
+
+<footer>
+<p>© 2026 Priyanshu Singh</p>
+</footer>
+
+</body>
+</html>
